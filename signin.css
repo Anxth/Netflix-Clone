@@ -1,0 +1,73 @@
+body{
+    background-color: rgb(57, 22, 28);
+}
+.logo{
+    height: 90px;
+    width: 200px;
+    left: 7%;
+    position: relative;
+}
+.navbar{
+    display: flex;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.064);
+}
+.box1{
+    position: relative;
+    height: 350px;
+    width: 30%;
+    top: 10px;
+    left: 34%;
+}
+.t1{
+    color: white;
+    position: relative;
+    width: 90%;
+}
+.t2{
+    color: white;
+    position: relative;
+    width: 90%;
+    top: -5%;
+    font-weight: 1;
+}
+.box2{
+    background-color: rgb(56, 27, 27);
+    position: relative;
+    width: 99%;
+    height: 60px;
+    border: 1px solid white;
+    border-radius: 5%;
+    top: -5%;
+}
+.t3{
+    color: rgba(255, 255, 255, 0.644);
+    position: relative;
+    left: 5%;
+    width: 80%;
+    font-weight: 1;
+}
+.box3{
+    background-color: red;
+    position: relative;
+    width: 99%;
+    height: 50px;
+    border-radius: 5%;
+    top: -7%;
+}
+.t4{
+    color: white;
+    position: relative;
+    text-align: center;
+    width: 100%;
+    top: 30%;
+    font-weight: 1;
+}
+.t5{
+    color: white;
+    font-weight: 1;
+}
+.t6{
+    color: white;
+    font-size: 15px;
+    font-weight: 1;
+}
