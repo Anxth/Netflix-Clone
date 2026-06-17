@@ -31,20 +31,21 @@ body{
     font-weight: 1;
 }
 .box2{
-    background-color: rgb(56, 27, 27);
+    background: transparent;
     position: relative;
     width: 99%;
     height: 60px;
-    border: 1px solid white;
     border-radius: 5%;
     top: -5%;
 }
 .t3{
-    color: rgba(255, 255, 255, 0.644);
+    background: transparent;
     position: relative;
     left: 5%;
     width: 80%;
-    font-weight: 1;
+    height: 50px;
+    border-color: white;
+    color: white;
 }
 .box3{
     background-color: red;
